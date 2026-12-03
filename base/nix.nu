@@ -420,7 +420,7 @@ export def "nix nh" [
     | default $env.NH_FLAKE?
     | default "/etc/nixos"
     let nh = "nh" | else_nix  $"($flake)#nh"
-    let nom = "nom" | else_nix $"($flake)#nix-output-monitor"
+    let rom = "rom" | else_nix $"($flake)#nix-output-monitor"
     let version = run-external $nh ...[--version]
     | parse "nh {major}.{minor}.{micro}"
     | update cells {detect type}
@@ -428,8 +428,9 @@ export def "nix nh" [
 
     # pre-build everything together
     let output =  (
-        run-external $nom ...[
+        run-external $rom ...[
             build
+            --
             ...$nix_opts
             --builders ($builders | str join ';')
             --print-out-paths
