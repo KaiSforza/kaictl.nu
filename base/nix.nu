@@ -5,6 +5,10 @@
 
 use ../lib *
 
+# Aliases
+
+export alias "flox activate" = ^flox activate --command nu
+
 # Regenerate the search db
 export def 'nix s regen' [
     --all # Regenerate all flakes in `nix registry list`

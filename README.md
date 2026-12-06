@@ -110,3 +110,11 @@ instead fully relying on the new `http ... --unix-socket ...` nushell command
 argument, removing the need for any other commands to be installed. Currently
 only does `pd ps` and `pd image ls`, other commands are just wrapped from
 `docker ...` or `podman ...`.
+
+## Testing
+
+Run the test suite from the repo root:
+
+```nu
+nu run-tests.nu
+```

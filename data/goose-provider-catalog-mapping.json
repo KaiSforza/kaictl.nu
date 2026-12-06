@@ -1,0 +1,207 @@
+{
+  "zhipu": [
+    "zhipuai"
+  ],
+  "zai_coding_plan": [
+    "zai-coding-plan"
+  ],
+  "zai": [
+    "zai"
+  ],
+  "vercel_ai_gateway": [
+    "vercel"
+  ],
+  "venice": [
+    "venice"
+  ],
+  "trustedrouter": [
+    "trustedrouter"
+  ],
+  "together": [
+    "togetherai"
+  ],
+  "custom_tensorix": [],
+  "tanzu_ai": [],
+  "scaleway": [
+    "scaleway"
+  ],
+  "saygm": [],
+  "saladcloud": [
+    "salad-cloud"
+  ],
+  "sakana": [
+    "sakana"
+  ],
+  "routstr": [],
+  "routerplex": [],
+  "pleumrouter": [],
+  "perplexity": [
+    "perplexity-agent"
+  ],
+  "ovhcloud": [
+    "ovhcloud"
+  ],
+  "orcarouter": [
+    "orcarouter"
+  ],
+  "opper": [
+    "opper"
+  ],
+  "opencode_zen": [
+    "opencode"
+  ],
+  "opencode_go": [
+    "opencode-go"
+  ],
+  "onysoft": [],
+  "omlx": [],
+  "ollama_cloud": [
+    "ollama-cloud"
+  ],
+  "nvidia": [
+    "nvidia"
+  ],
+  "novita": [
+    "novita-ai"
+  ],
+  "nearai": [
+    "nearai"
+  ],
+  "moonshot": [
+    "moonshotai"
+  ],
+  "mistral": [
+    "mistral"
+  ],
+  "minimax": [
+    "minimax"
+  ],
+  "meta": [
+    "meta"
+  ],
+  "lynkr": [
+    "lynkr"
+  ],
+  "lmstudio": [
+    "lmstudio"
+  ],
+  "llmman": [],
+  "llama_swap": [],
+  "lemonade": [],
+  "ionet": [
+    "io-net"
+  ],
+  "inception": [
+    "inception"
+  ],
+  "iflytek_astron": [],
+  "iflytek": [],
+  "groq": [
+    "groq"
+  ],
+  "futurmix": [],
+  "friendli": [
+    "friendli"
+  ],
+  "fireworks-ai": [
+    "fireworks-ai"
+  ],
+  "eurouter": [],
+  "empiriolabs": [
+    "empiriolabs"
+  ],
+  "custom_deepseek": [],
+  "cortecs": [
+    "cortecs"
+  ],
+  "cerebras": [
+    "cerebras"
+  ],
+  "celeris": [],
+  "atomic_chat": [
+    "atomic-chat"
+  ],
+  "amazeeai": [],
+  "alibaba": [
+    "alibaba"
+  ],
+  "aimlapi": [
+    "aimlapi"
+  ],
+  "aihubmix": [
+    "aihubmix"
+  ],
+  "aigateway": [],
+  "amp-acp": [],
+  "anthropic": [
+    "anthropic"
+  ],
+  "avian": [],
+  "aws_bedrock": [
+    "amazon-bedrock"
+  ],
+  "azure_foundry": [
+    "azure"
+  ],
+  "azure_openai": [
+    "azure"
+  ],
+  "chatgpt_codex": [
+    "openai"
+  ],
+  "claude-acp": [],
+  "claude-code": [],
+  "codex": [],
+  "codex-acp": [],
+  "copilot-acp": [],
+  "cursor-agent": [],
+  "databricks": [
+    "databricks"
+  ],
+  "gcp_vertex_ai": [
+    "google-vertex"
+  ],
+  "gemini-cli": [],
+  "gemini_oauth": [
+    "google"
+  ],
+  "github_copilot": [
+    "github-copilot"
+  ],
+  "gondola": [],
+  "google": [
+    "google"
+  ],
+  "huggingface": [
+    "huggingface"
+  ],
+  "kimi_code": [
+    "kimi-code-plan-cn"
+  ],
+  "litellm": [],
+  "local": [],
+  "muse_code": [
+    "meta"
+  ],
+  "nano-gpt": [
+    "nano-gpt"
+  ],
+  "ollama": [],
+  "openai": [
+    "openai"
+  ],
+  "openrouter": [
+    "openrouter"
+  ],
+  "pi-acp": [],
+  "sagemaker_tgi": [],
+  "snowflake": [],
+  "test": [],
+  "tetrate": [],
+  "xai": [
+    "xai"
+  ],
+  "xai_oauth": [
+    "xai"
+  ]
+}
