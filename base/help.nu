@@ -884,13 +884,13 @@ export def main [
             ...$modules
         ] | compact -e
     } else {
-        error make {
-            msg: "did not find anything under this name"
-            label: {
-                text: "Not found"
-                span: (metadata $item).span
-            }
-        }
+        # error make {
+        #     msg: "did not find anything under this name"
+        #     label: {
+        #         text: "Not found"
+        #         span: (metadata $item).span
+        #     }
+        # }
     }
 }
 
