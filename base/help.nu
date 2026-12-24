@@ -1,4 +1,5 @@
 # Show help information for nushell and external commands
+use std/log
 
 # Default indent to use, set to 2 for compactness
 const indent = "  "

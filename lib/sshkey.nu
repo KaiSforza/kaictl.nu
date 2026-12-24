@@ -1,4 +1,5 @@
 use ./consts.nu *
+use std/log
 
 # Declaring this here so it can be used more quickly in the `sort`
 const DSF = {

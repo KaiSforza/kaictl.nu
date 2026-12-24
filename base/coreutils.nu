@@ -289,6 +289,7 @@ def "proc stat" [
     | rename ...$columns
     | first
     | upsert starttime {|p|
+        $p.starttime
         | into int
         | $in / $ticksize
         | into duration --unit sec

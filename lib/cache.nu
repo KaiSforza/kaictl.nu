@@ -2,6 +2,7 @@
 
 use ./sshkey.nu *
 use ./consts.nu *
+use std/log
 
 # Read from a cache if it exists, or default to an empty record.
 #
